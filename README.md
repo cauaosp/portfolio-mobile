@@ -1,2 +1,3 @@
 # portfolio-mobile
-portfolio mobile criado com Kotlin
+
+Primeiro app mobile criado com Kotlin para ser um Portfolio.
